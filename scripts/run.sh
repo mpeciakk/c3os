@@ -1,0 +1,1 @@
+qemu-system-i386 build/image.iso -serial mon:stdio

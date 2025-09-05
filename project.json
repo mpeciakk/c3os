@@ -1,0 +1,23 @@
+{
+  "langrev": "1",
+  "authors": [ "mpeciak" ],
+  "version": "0.1.0",
+  "sources": [ "src/**" ],
+  "c-sources": [ "src/**" ],
+  "output": "build",
+  "target": "elf-x86",
+  "targets": {
+    "c3os": {
+      "type": "object-files"
+    }
+  },
+  "cc": "i686-elf-gcc",
+  "cpu": "O0",
+  "opt": "O0",
+  "optlevel": "none",
+  "optsize": "none",
+  "reloc": "none",
+  "use-stdlib": false,
+  "debug-info": "full",
+  "link-libc": false
+}
